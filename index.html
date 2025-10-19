@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+			<title>Profile Card — Stage 0</title>
+			<meta name="description" content="Accessible, responsive Profile Card with semantic HTML, test IDs, and vanilla JS." />
+			<meta name="color-scheme" content="dark light">
+			<link rel="preload" href="styles.css" as="style" />
+			<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+			<div class="accent-glow" aria-hidden="true"></div>
+			<main class="container" data-testid="test-container">
+			<!-- Profile Card Root -->
+			<article class="profile-card" data-testid="test-profile-card" aria-label="User Profile Card">
+				<header class="card-header" data-testid="test-card-header">
+					  <h2 id="userName" data-testid="test-user-name">Jah'swill Uchechi Emmanuel</h2>
+					<div class="meta" data-testid="test-meta">
+						<span>Current time (ms):
+							<strong id="userTime" data-testid="test-user-time" aria-live="polite">0</strong>
+						</span>
+					</div>
+				</header>
+
+				<div class="content grid" data-testid="test-card-grid">
+					<!-- Left column: Avatar + controls -->
+					<section class="left" data-testid="test-left">
+						<figure class="avatar" data-testid="test-avatar-figure">
+											<img
+												id="userAvatar"
+												data-testid="test-user-avatar"
+												src="https://jahswill.tech/HeroImg.png"
+												alt="Profile avatar of Jah'swill Uchechi Emmanuel"
+												width="320"
+												height="320"
+												loading="eager"
+											/>
+							<figcaption data-testid="test-avatar-caption">Avatar</figcaption>
+						</figure>
+
+						<div class="controls" data-testid="test-avatar-controls">
+							<div>
+								<label for="avatarUrl" data-testid="test-avatar-url-label">Avatar URL</label>
+								<div class="row">
+									<input id="avatarUrl" name="avatarUrl" type="url" placeholder="https://example.com/me.jpg"
+												 data-testid="test-avatar-url-input" />
+									<button id="applyUrl" type="button" data-testid="test-avatar-apply-button">Apply</button>
+								</div>
+							</div>
+
+							<div>
+								<label for="avatarFile" data-testid="test-avatar-file-label">Or upload image</label>
+								<input id="avatarFile" name="avatarFile" type="file" accept="image/*" data-testid="test-avatar-file-input" />
+								<input id="avatarBlobUrl" type="text" readonly placeholder="Blob URL will appear here"
+											 aria-label="Generated image URL" data-testid="test-avatar-blob-url" />
+							</div>
+						</div>
+					</section>
+
+					<!-- Right column: Text content -->
+					<section class="right" data-testid="test-right">
+						<section class="block" aria-labelledby="bioHeading" data-testid="test-bio-block">
+							<h3 id="bioHeading" data-testid="test-bio-heading">Bio</h3>
+											<p class="bio" data-testid="test-user-bio">
+												I'm a FullStack Software Engineer with a passion for building scalable web applications from frontend
+												to backend. My expertise spans modern JavaScript frameworks, server-side technologies, databases, and
+												cloud platforms to create complete digital solutions that solve real-world problems.
+											</p>
+						</section>
+
+						<section class="block" aria-labelledby="socialHeading" data-testid="test-social-block">
+							<h3 id="socialHeading" data-testid="test-social-heading">Social</h3>
+							<nav class="social" aria-label="Social Links" data-testid="test-social-nav">
+						  <ul class="social-list" data-testid="test-user-social-links">
+						    <li><a class="link" href="https://jahswill.tech" target="_blank" rel="noopener noreferrer"
+							    data-testid="test-user-social-website" aria-label="Website">Website</a></li>
+						    <li><a class="link" href="https://github.com/jayzwillz" target="_blank" rel="noopener noreferrer"
+							    data-testid="test-user-social-github" aria-label="GitHub">GitHub</a></li>
+						    <li><a class="link" href="https://linkedin.com/in/jayzwillz" target="_blank" rel="noopener noreferrer"
+							    data-testid="test-user-social-linkedin" aria-label="LinkedIn">LinkedIn</a></li>
+						    <li><a class="link" href="mailto:jahswill4jahs@gmail.com" target="_blank" rel="noopener noreferrer"
+							    data-testid="test-user-social-email" aria-label="Email">Email</a></li>
+						    <li><a class="link" href="https://wa.me/2349016510703" target="_blank" rel="noopener noreferrer"
+							    data-testid="test-user-social-whatsapp" aria-label="WhatsApp">WhatsApp</a></li>
+						  </ul>
+							</nav>
+						</section>
+
+						<section class="block" aria-labelledby="hobbiesHeading" data-testid="test-hobbies-block">
+							<h3 id="hobbiesHeading" data-testid="test-hobbies-heading">Hobbies</h3>
+											<ul class="hobbies" data-testid="test-user-hobbies">
+												<li class="chip" data-testid="test-hobby-1">Building side projects</li>
+												<li class="chip" data-testid="test-hobby-2">Open-source</li>
+												<li class="chip" data-testid="test-hobby-3">Reading docs</li>
+											</ul>
+						</section>
+
+						<section class="block" aria-labelledby="dislikesHeading" data-testid="test-dislikes-block">
+							<h3 id="dislikesHeading" data-testid="test-dislikes-heading">Dislikes</h3>
+							<ul class="dislikes" data-testid="test-user-dislikes">
+								<li class="chip" data-testid="test-dislike-1">Spam</li>
+								<li class="chip" data-testid="test-dislike-2">Unclear docs</li>
+								<li class="chip" data-testid="test-dislike-3">Slow UIs</li>
+							</ul>
+						</section>
+					</section>
+				</div>
+
+			<footer class="card-footer" data-testid="test-card-footer">
+				<p>&copy; 2025 Jah'swill Uchechi Emmanuel. All rights reserved.</p>
+			</footer>
+			</article>
+		</main>
+
+			<script src="script.js" defer></script>
+	</body>
+	</html>
+
