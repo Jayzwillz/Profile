@@ -8,6 +8,7 @@ A small, accessible, responsive Profile Card built with semantic HTML, modern CS
 
 ## Requirements coverage
 
+### Stage 0 (Profile Card)
 - Profile card root — `data-testid="test-profile-card"`
 - Name — `data-testid="test-user-name"`
 - Bio — `data-testid="test-user-bio"`
@@ -20,6 +21,14 @@ A small, accessible, responsive Profile Card built with semantic HTML, modern CS
 - Keyboard focus styles visible for links, buttons, and inputs
 - Responsive layout using CSS Grid; stacks on mobile, two-column on wider screens
 - Avatar accepts URL or uploaded image (upload generates a Blob URL displayed in a read-only field)
+
+### Stage 1 (New Pages)
+- Contact page fields: `test-contact-name`, `test-contact-email`, `test-contact-subject`, `test-contact-message`, `test-contact-submit`
+- Error messages: `test-contact-error-name|email|subject|message`; success: `test-contact-success`
+- Validation: all fields required, email format, message min 10 chars; success only after valid submission
+- Accessibility: labels linked via `for`, errors tied via `aria-describedby`, `aria-invalid` on invalid
+- About page sections: `test-about-bio`, `test-about-goals`, `test-about-confidence`, `test-about-future-note`, `test-about-extra`
+- Semantic: `main`, `section`, `h2/h3`, lists for goals
 
 ## Getting started (local)
 

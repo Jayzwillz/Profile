@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Me — Stage 1</title>
+    <meta name="description" content="About Me page — reflections and goals with semantic, accessible structure." />
+    <link rel="preload" href="styles.css" as="style" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="accent-glow" aria-hidden="true"></div>
+    <header class="site-nav" data-testid="test-nav">
+      <nav aria-label="Primary">
+        <a href="index.html" data-testid="test-nav-home">Home</a>
+        <a href="about.html" aria-current="page" data-testid="test-nav-about">About</a>
+        <a href="contact.html" data-testid="test-nav-contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="container" data-testid="test-about-page">
+      <article class="profile-card" aria-label="About Me content">
+        <header class="card-header">
+          <h2>About Me</h2>
+        </header>
+        <div class="content">
+          <section class="block" aria-labelledby="aboutBioHeading">
+            <h3 id="aboutBioHeading">Bio</h3>
+            <p data-testid="test-about-bio">
+              I'm a FullStack Software Engineer focused on building scalable, user-centric applications
+              from frontend to backend. I care deeply about accessibility, performance, and clean code.
+            </p>
+          </section>
+
+          <section class="block" aria-labelledby="aboutGoalsHeading">
+            <h3 id="aboutGoalsHeading">Goals in this program</h3>
+            <ul data-testid="test-about-goals">
+              <li>Refine accessibility practices and semantic HTML usage</li>
+              <li>Strengthen testing discipline and automation</li>
+              <li>Ship polished, production-grade UI components quickly</li>
+            </ul>
+          </section>
+
+          <section class="block" aria-labelledby="aboutConfidenceHeading">
+            <h3 id="aboutConfidenceHeading">Areas of low confidence</h3>
+            <p data-testid="test-about-confidence">
+              Balancing speed with perfect UX details. I'm improving by setting strict timeboxes and
+              iterating with feedback.
+            </p>
+          </section>
+
+          <section class="block" aria-labelledby="aboutFutureHeading">
+            <h3 id="aboutFutureHeading">Note to future self</h3>
+            <p data-testid="test-about-future-note">
+              Keep shipping. Keep learning. Seek feedback early. Prioritize accessibility and maintainability.
+            </p>
+          </section>
+
+          <section class="block" aria-labelledby="aboutExtraHeading">
+            <h3 id="aboutExtraHeading">Extra thoughts</h3>
+            <p data-testid="test-about-extra">
+              Community matters. Collaborating with peers accelerates growth and keeps things fun.
+            </p>
+          </section>
+        </div>
+        <footer class="card-footer">
+          <p>&copy; 2025 Jah'swill Uchechi Emmanuel. All rights reserved.</p>
+        </footer>
+      </article>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

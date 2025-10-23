@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us — Stage 1</title>
+    <meta name="description" content="Contact form with validation — semantic, accessible, responsive." />
+    <link rel="preload" href="styles.css" as="style" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="accent-glow" aria-hidden="true"></div>
+    <header class="site-nav" data-testid="test-nav">
+      <nav aria-label="Primary">
+        <a href="index.html" data-testid="test-nav-home">Home</a>
+        <a href="about.html" data-testid="test-nav-about">About</a>
+        <a href="contact.html" aria-current="page" data-testid="test-nav-contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="container" data-testid="test-contact-page">
+      <article class="profile-card" aria-label="Contact form card">
+        <header class="card-header">
+          <h2>Contact Us</h2>
+        </header>
+        <div class="content">
+          <form id="contactForm" novalidate data-testid="test-contact-form" aria-describedby="formHelp">
+            <p id="formHelp" class="muted">All fields are required.</p>
+
+            <div class="form-row">
+              <label for="contactName">Full name</label>
+              <input type="text" id="contactName" name="name" autocomplete="name" required
+                     data-testid="test-contact-name" aria-describedby="err-name" />
+              <p class="error" id="err-name" role="alert" data-testid="test-contact-error-name" hidden></p>
+            </div>
+
+            <div class="form-row">
+              <label for="contactEmail">Email</label>
+              <input type="email" id="contactEmail" name="email" autocomplete="email" required
+                     data-testid="test-contact-email" aria-describedby="err-email" />
+              <p class="error" id="err-email" role="alert" data-testid="test-contact-error-email" hidden></p>
+            </div>
+
+            <div class="form-row">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" name="subject" required
+                     data-testid="test-contact-subject" aria-describedby="err-subject" />
+              <p class="error" id="err-subject" role="alert" data-testid="test-contact-error-subject" hidden></p>
+            </div>
+
+            <div class="form-row">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="5" required
+                        data-testid="test-contact-message" aria-describedby="err-message"></textarea>
+              <p class="error" id="err-message" role="alert" data-testid="test-contact-error-message" hidden></p>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" data-testid="test-contact-submit">Submit</button>
+            </div>
+
+            <p class="success" id="contactSuccess" data-testid="test-contact-success" role="status" hidden>
+              Thank you! Your message has been received.
+            </p>
+          </form>
+        </div>
+        <footer class="card-footer">
+          <p>&copy; 2025 Jah'swill Uchechi Emmanuel. All rights reserved.</p>
+        </footer>
+      </article>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
